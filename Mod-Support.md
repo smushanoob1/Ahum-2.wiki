@@ -19,3 +19,17 @@ PlanetShine - Adds shine to your craft from planets. https://forum.kerbalspacepr
 Distance Object Enhancement Continued - See planets from a distance. https://forum.kerbalspaceprogram.com/index.php?/topic/205063-ksp-131-distant-object-enhancement-doe-l-under-new-management-21112-2023-0421/
 
 Kerbalism - Adds magnetospheres when used with Ahum 2 https://forum.kerbalspaceprogram.com/index.php?/topic/190382-15-110-kerbalism-311/
+
+
+
+
+
+
+
+
+##  Parallax support
+Adds trees and better terrain. Currently very rudimentary and the support files are not ready yet for release because of licensing reasons. Still figuring stuff out :) . 
+
+![Parallax on Iris. ](https://media.discordapp.net/attachments/1021120184083284068/1099661801093869729/image.png?width=832&height=666)
+
+![](https://media.discordapp.net/attachments/1021120184083284068/1099645345711013948/image.png?width=832&height=666)
