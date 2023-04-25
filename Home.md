@@ -7,5 +7,3 @@ Guide
 Compatible Mods
 Support
 Lore/Misc
-
-## test
