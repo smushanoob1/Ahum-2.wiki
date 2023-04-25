@@ -32,4 +32,21 @@ Adds trees and better terrain. Currently very rudimentary and the support files 
 
 ![Parallax on Iris. ](https://media.discordapp.net/attachments/1021120184083284068/1099661801093869729/image.png?width=832&height=666)
 
+![](https://media.discordapp.net/attachments/1021120184083284068/1099662582178123796/image.png?width=832&height=666)
+
 ![](https://media.discordapp.net/attachments/1021120184083284068/1099645345711013948/image.png?width=832&height=666)
+
+## Scatterer Support
+Makes atmospheres 3d, adds ring shadows, custom sunflare and allows for much more hard-to-explain effects. 
+![Vesper with Scatterer](https://media.discordapp.net/attachments/1021120184083284068/1077556057720762368/image.png?width=731&height=666)
+
+![](https://media.discordapp.net/attachments/224860633525518347/1062413269391913041/image.png)
+
+![](https://media.discordapp.net/attachments/1021120184083284068/1099661541781024868/image.png?width=832&height=666)
+
+## Environmental Visual Enhancements
+Adds clouds with support for the volumetric clouds (volumetrics coming in v0.3.0), really putting the cherry on top of a good scene.
+![](https://media.discordapp.net/attachments/1021120184083284068/1099630824158142525/image.png?width=832&height=666)
+
+## Planetshine
+Adds planet reflections that show on your craft and Kerbals. Also makes the ambient light change based on planet color instead of the colorless Scatterer ambient lighting.
