@@ -52,3 +52,9 @@ Adds clouds with support for the volumetric clouds (volumetrics coming in v0.3.0
 
 ## Planetshine
 Adds planet reflections that show on your craft and Kerbals. Also makes the ambient light change based on planet color instead of the colorless Scatterer ambient lighting.
+![](https://cdn.discordapp.com/attachments/1078802578638393506/1100547884304306336/image.png)
+
+## Singularity
+
+Adds accretion disk and gravity-warping effects to Mauran, for a nice scene.
+![](https://media.discordapp.net/attachments/1078802578638393506/1100515249859346442/image.png?width=832&height=666)
