@@ -23,7 +23,10 @@ Kerbalism - Adds magnetospheres when used with Ahum 2 https://forum.kerbalspacep
 
 
 
+## (REQUIRED) - **Niako Utils **
 
+Adds new and intuitive terrain system that allows for higher definition PQS (terrain shape). Required for use because it replaces part of the planetary config that will error out if it can't find the mod. 
+https://forum.kerbalspaceprogram.com/index.php?/topic/207768-112-niakos-kopernicus-utilities-smoother-heightmaps/#comment-4117435
 
 
 
