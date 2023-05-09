@@ -6,17 +6,20 @@ This planet pack focuses on well-polished terrain features, compatibility, cloud
 
 Mauran-Olaorin Barycenter
 
-* Mauran
-* Olaorin
+> * Mauran
+> * Olaorin
 
 **Planets**
 
-* Blunkel
-* Ructer **--- Ructer A _(Klakle)_**
-* Irch - (no moons yet)
-* Iris **--- Iris A _(Vesper)_**
+> * Blunkel
+> * Ructer **--- Ructer A _(Klakle)_**
+> * Aloadae - (no moons yet)
+> * The Iris **--- Iris A _(Vesper)_**
 
-(asteroid belt)
+**(asteroid belt)**
+>* S'all
+>* Asinius
+>* Mene
 
-* wip
+> 
 
